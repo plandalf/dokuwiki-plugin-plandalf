@@ -1,0 +1,7 @@
+base plandalf
+author Mitchell Flindell
+email hello@plandalf.com
+date 2026-12-23
+name Plandalf
+desc Add Buy buttons, inline Checkouts and Deadline timers to wiki pages.
+url https://www.dokuwiki.org/plugin:plandalf

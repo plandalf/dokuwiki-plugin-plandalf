@@ -1,0 +1,5 @@
+#config__manager input[id$="plandalf____host"] {
+    width: 38ch;
+    max-width: 100%;
+    text-transform: none;
+}
